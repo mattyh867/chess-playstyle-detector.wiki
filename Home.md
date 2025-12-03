@@ -1,4 +1,4 @@
-# Chess Playstyle Classifier
+# Chess Playstyle Detector
 
 This project aims to apply machine learning techniques to identify and classify distinct playing styles in chess from historical game data. The computer science problem is to develop an effective classification model that can recognise strategic and tactical patterns within a game of chess given the context of board. It must also be able to evaluate style consistency and variation between different styles within an individual player. My goal is for the model to be usable by the average player who wants to see their general playstyle; it would not be a tool for game analysis.
 
